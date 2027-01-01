@@ -1,0 +1,7 @@
+---
+layout: base
+---
+<h1>{{ page.title }}</h1>
+<p>{{ page.date | date: "%d/%m/%Y" }}</p>
+{% if page.foto %}<img src="{{ '/fotos/' | append: page.foto | relative_url }}" alt="{{ page.title | escape }}">{% endif %}
+{{ content }}

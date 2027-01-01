@@ -1,0 +1,16 @@
+---
+layout: base
+title: Serviços realizados em Sorocaba
+permalink: /blog/
+description: Fotos e relatos de serviços de chaveiro realizados em Sorocaba pelo Chaveiro Marques.
+---
+<h1>Serviços realizados</h1>
+{% for post in site.posts %}
+<article>
+<h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
+{% if post.foto %}<img src="{{ '/fotos/' | append: post.foto | relative_url }}" alt="{{ post.title | escape }}" loading="lazy">{% endif %}
+<p>{{ post.excerpt | strip_html | truncate: 160 }}</p>
+</article>
+{% else %}
+<p>Em breve, fotos dos nossos serviços.</p>
+{% endfor %}

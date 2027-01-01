@@ -1,0 +1,6 @@
+title: Chaveiro Marques Sorocaba
+timezone: America/Sao_Paulo
+permalink: /blog/:title/
+defaults:
+  - scope: {path: "", type: posts}
+    values: {layout: post}
