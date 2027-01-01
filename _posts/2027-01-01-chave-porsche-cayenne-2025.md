@@ -7,4 +7,8 @@ O cliente perdeu todas as chaves de um Porsche 2025 blindado. Fizemos a abertura
 
 ![Duas chaves presenciais Porsche]({{ '/fotos/duas-chaves-porsche-2025-chaveiro-marques.jpg' | relative_url }})
 
+![Volante do Porsche Cayenne com o painel ligado]({{ '/fotos/porsche-cayenne-volante.jpg' | relative_url }})
+
+![Interior do Porsche Cayenne]({{ '/fotos/porsche-cayenne-interior.jpg' | relative_url }})
+
 Perdeu a chave do seu carro? Informe marca, modelo e ano pelo WhatsApp.

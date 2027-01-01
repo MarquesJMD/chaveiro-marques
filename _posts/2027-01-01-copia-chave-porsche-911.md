@@ -1,9 +1,9 @@
 ---
-title: "Cópia de chave do Porsche 911"
+title: "Cópia de chave do Porsche 911 para cliente de São Paulo"
 foto: porsche-911-copia-chave-volante.jpg
 description: Cópia de chave de Porsche 911 feita pelo Chaveiro Marques, de Sorocaba.
 ---
-Fizemos a cópia da chave de um Porsche 911 para um cliente.
+Fizemos a cópia da chave de um Porsche 911 para um cliente de São Paulo.
 
 ![Chave nova do Porsche 911 no interior do carro]({{ '/fotos/porsche-911-chave-nova.jpg' | relative_url }})
 
