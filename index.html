@@ -81,11 +81,11 @@ footer a{color:var(--brass);font-weight:700}
 a:focus-visible,summary:focus-visible{outline:3px solid var(--brass);outline-offset:2px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .ilus{margin:0 0 14px}.ilus img{display:block;width:100%;height:auto;border-radius:12px}.ilus figcaption{font-size:12px;opacity:.6;margin-top:4px}
-.bg:before{content:"";position:absolute;inset:0;background:url(fotos/mini/topo-911.webp) center/cover;opacity:0;animation:troca 12s infinite}
-.legendas{display:grid;align-self:flex-end;justify-items:end}.legendas .legenda{grid-area:1/1}.l2{opacity:0;animation:troca 12s infinite}.l1{animation:sai 12s infinite}
+.bg:before{content:"";position:absolute;inset:0;opacity:0}.go .bg:before{background:url(fotos/mini/topo-911.webp) center/cover;animation:troca 12s infinite}
+.legendas{display:grid;align-self:flex-end;justify-items:end}.legendas .legenda{grid-area:1/1}.l2{opacity:0}.go .l2{animation:troca 12s infinite}.go .l1{animation:sai 12s infinite}
 @keyframes troca{0%,42%{opacity:0}50%,92%{opacity:1}100%{opacity:0}}
 @keyframes sai{0%,42%{opacity:1}50%,92%{opacity:0}100%{opacity:1}}
-@media(prefers-reduced-motion:reduce){.bg:before,.l1,.l2{animation:none}}
+@media(prefers-reduced-motion:reduce){.go .bg:before,.go .l1,.go .l2{animation:none}}
 article figure.ilus{background:none;border:0;box-shadow:none;border-radius:0;padding:0;overflow:visible}article figure.ilus img{aspect-ratio:16/9;height:auto;object-fit:cover}article figure.ilus figcaption{background:none;color:#5b6270;opacity:1;padding:0;font-size:12px}
 </style>
 </head>
@@ -122,5 +122,6 @@ article figure.ilus{background:none;border:0;box-shadow:none;border-radius:0;pad
 </main>
 <footer><div class="w"><img class="logo" src="fotos/logo-chaveiro-marques.png" alt="Chaveiro Marques: residência, automóvel e indústria" loading="lazy"><p><strong>Chaveiro Marques</strong>, Sorocaba, SP. Atendimento 24 horas.</p><p>Telefone e WhatsApp: <a href="tel:+5515981430587">(15) 98143-0587</a></p><p style="margin:16px 0"><a class="btn insta" href="https://www.instagram.com/chaveiromarquessorocaba/"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg> @chaveiromarquessorocaba</a></p><p>© 2027</p></div></footer>
 <nav class="bar" aria-label="Contato rápido"><a class="btn call" href="tel:+5515981430587">Ligar</a><a class="btn zap" href="https://wa.me/5515981430587?text=Ol%C3%A1%21%20Preciso%20de%20um%20chaveiro%20em%20Sorocaba.%20Pode%20me%20ajudar%3F">WhatsApp</a></nav>
+<script>addEventListener('load',function(){setTimeout(function(){document.body.classList.add('go')},2000)})</script>
 </body>
 </html>
